@@ -2,7 +2,7 @@
  * @file SeismicNode.ino
  * @brief STA/LTA-based seismic monitoring example.
  *
- * @version 2.1.0
+ * @version 2.1.1
  * @date 2026
  * @author İsmail Caner Naz
  * @email ismailcanernaz@aol.com
@@ -24,16 +24,16 @@
 #include <ESP8266WebServer.h>
 #include <ArduinoOTA.h>
 #include <Wire.h>
+#include <StaLta.h>
 //#include <time.h>
 
 #include "Calibration.h"
-#include "StaLta.h"
 #include "WebDashboard.h"
 
 // --------------------------------------------------------------------------
 // FIRMWARE VERSION (printed at boot for field identification)
 // --------------------------------------------------------------------------
-constexpr const char* FIRMWARE_VERSION = "2.1.0";
+constexpr const char* FIRMWARE_VERSION = "2.1.1";
 
 // --------------------------------------------------------------------------
 // HARDWARE & SERVER CONFIGURATION
