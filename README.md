@@ -244,7 +244,7 @@ The library uses fixed-size arrays and standard C++ features. The example is des
 
 ## Version
 
-**2.1.0**
+**2.1.1**
 
 ## License
 
