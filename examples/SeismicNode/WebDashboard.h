@@ -12,7 +12,7 @@
  *
  * @author İsmail Caner Naz
  * @email ismailcanernaz@aol.com
- * @version 2.1.0
+ * @version 2.1.1
  * @date 2026
  *
  * @copyright Copyright (c) 2026 İsmail Caner Naz
@@ -81,7 +81,7 @@ inline String buildRootPage(
     html += "<label>Z:</label><br>";
     html += "<input type='text' value='" + initialZString + "' readonly><br>";
     html += "<p><a href='/reset'>Reset Event Counters</a></p>";
-    html += "<h3>ESP-01 & ADXL345</h3>";
+    html += "<h3>ESP-01 & ADXL345 v.2.1.1</h3>";
     html += "</body></html>";
 
     return html;
