@@ -5,7 +5,7 @@
  *
  * @author İsmail Caner Naz
  * @email ismailcanernaz@aol.com
- * @version 2.1.0
+ * @version 2.1.1
  * @date 2026
  *
  * @copyright Copyright (c) 2026 İsmail Caner Naz
